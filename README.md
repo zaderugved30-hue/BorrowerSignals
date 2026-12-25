@@ -1,6 +1,6 @@
 <div align="center">
-# BorrowerSignals
-  
+
+# BorrowerSignals  
 # Consumer Lending Risk Insights
 
 ### Data-Driven Credit Risk Analytics
